@@ -1,8 +1,0 @@
-Claims "tier2_fixes"
-T1 committed-only exact, stratum F, row-aligned, clean all-scalar rows (no swap, no leak, all-scalar gold): xLAM ID (full_xlam_eval) ub 81.1 mb 83.5 (n=3014); xLAM unseen schema (full_xlam_test_ood_schema) ub 84.5 mb 84.4 (n=4524). Unseen minus ID: ub +3.5 [+1.3, +5.7], mb +1.0 [-1.2, +3.1] pp (cluster bootstrap).
-T2 no xLAM unseen-schema F row uses a gold tool that occurs in full_xlam_eval; 79.9% of Hermes unseen-schema F rows use a gold tool that also occurs in full_hermes_eval. On clean Hermes unseen rows accuracy is ub 71.4 / mb 63.6 when the tool also occurs in ID (n=77) and 28.6 / 26.7 when it does not (n=105).
-T3 the xLAM unseen-schema file has no complex (array/object) F rows; xLAM ID has 16.8%.
-T4 every row of the two "paraphrase" files equals a row of the ID or unseen-schema file up to letter case; correctness changes between parent and toggled row for 43 of 1341 (ub) and 49 of 1341 (mb) Hermes F rows and 51 of 6868 (ub), 84 of 6868 (mb) xLAM F rows.
-T5 zero-margin fix (commit rows refused with reason low_joint_margin and joint_margin exactly 0, using the stored payload), Tier 1: stratum F new commits 40 / 40 (Hermes ub / mb) and 49 / 49 (xLAM), of which correct 40 / 39 and 49 / 49; stratum A new commits 18 / 37 and 5 / 7, of which correct 2 / 3 and 2 / 2.
-T6 after the zero-margin fix committed-only exact on clean F rows: Hermes ub 62.0 mb 54.3; xLAM ub 76.3 mb 79.5.
-T7 rows refused with schema_invalid type_mismatch on xLAM stratum F: 92 (ub), 86 (mb). If each mistyped schema default is converted to its declared type and the call is committed, 45 of 92 (ub) and 46 of 86 (mb) are exactly right.
