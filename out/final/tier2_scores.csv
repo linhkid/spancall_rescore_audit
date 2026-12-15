@@ -1,0 +1,71 @@
+corpus,file,subset,n,system,official_by_id,official_row_aligned,committed,committed_strict
+hermes,ID,F all,1367,ub,65.69,65.76,62.47,58.96
+hermes,ID,F all,1367,mb,57.86,57.79,54.21,50.77
+hermes,ID,F leaked,944,ub,72.56,72.67,70.34,68.43
+hermes,ID,F leaked,944,mb,63.35,63.24,60.81,57.73
+hermes,ID,F not leaked,423,ub,50.35,50.35,44.92,37.83
+hermes,ID,F not leaked,423,mb,45.63,45.63,39.48,35.22
+hermes,ID,clean,308,ub,57.14,57.14,50.0,43.83
+hermes,ID,clean,308,mb,52.27,52.27,44.16,39.61
+hermes,ID,clean natural,130,ub,54.62,54.62,48.46,40.0
+hermes,ID,clean natural,130,mb,47.69,47.69,40.0,34.62
+hermes,ID,clean natural scalar,63,ub,73.02,73.02,60.32,52.38
+hermes,ID,clean natural scalar,63,mb,66.67,66.67,53.97,49.21
+hermes,ID,clean scalar,194,ub,71.13,71.13,59.79,53.61
+hermes,ID,clean scalar,194,mb,65.46,65.46,54.12,49.48
+hermes,Unseen,F all,1204,ub,67.77,68.27,62.87,60.8
+hermes,Unseen,F all,1204,mb,63.29,63.62,58.22,54.65
+hermes,Unseen,F leaked,1005,ub,67.86,68.46,65.17,63.18
+hermes,Unseen,F leaked,1005,mb,63.28,63.68,61.0,57.11
+hermes,Unseen,F not leaked,199,ub,67.34,67.34,51.26,48.74
+hermes,Unseen,F not leaked,199,mb,63.32,63.32,44.22,42.21
+hermes,Unseen,clean,182,ub,64.29,64.29,46.7,45.6
+hermes,Unseen,clean,182,mb,63.19,63.19,42.31,40.11
+hermes,Unseen,clean natural,96,ub,58.33,58.33,43.75,42.71
+hermes,Unseen,clean natural,96,mb,56.25,56.25,36.46,34.38
+hermes,Unseen,clean natural scalar,46,ub,80.43,80.43,50.0,47.83
+hermes,Unseen,clean natural scalar,46,mb,84.78,84.78,54.35,50.0
+hermes,Unseen,clean scalar,99,ub,83.84,83.84,51.52,49.49
+hermes,Unseen,clean scalar,99,mb,88.89,88.89,56.57,52.53
+hermes,Case,F all,1341,ub,71.66,71.29,64.8,62.34
+hermes,Case,F all,1341,mb,63.16,63.46,56.97,54.74
+hermes,Case,F leaked,947,ub,76.66,76.14,71.7,70.22
+hermes,Case,F leaked,947,mb,66.21,66.63,62.3,60.08
+hermes,Case,F not leaked,394,ub,59.64,59.64,48.22,43.4
+hermes,Case,F not leaked,394,mb,55.84,55.84,44.16,41.88
+hermes,Case,clean,289,ub,67.13,67.13,51.9,48.79
+hermes,Case,clean,289,mb,66.09,66.09,50.52,47.75
+hermes,Case,clean scalar,222,ub,73.87,73.87,54.05,50.45
+hermes,Case,clean scalar,222,mb,72.97,72.97,53.15,50.0
+xlam,ID,F all,4571,ub,75.89,75.89,71.38,69.92
+xlam,ID,F all,4571,mb,77.51,77.49,73.07,71.49
+xlam,ID,F not leaked,4571,ub,75.89,75.89,71.38,69.92
+xlam,ID,F not leaked,4571,mb,77.51,77.49,73.07,71.49
+xlam,ID,clean,3759,ub,75.76,75.76,70.52,68.9
+xlam,ID,clean,3759,mb,77.84,77.81,72.65,70.82
+xlam,ID,clean natural,1585,ub,76.4,76.4,71.61,69.53
+xlam,ID,clean natural,1585,mb,78.61,78.61,73.88,71.61
+xlam,ID,clean natural scalar,1252,ub,87.94,87.94,82.91,80.27
+xlam,ID,clean natural scalar,1252,mb,90.81,90.81,85.78,82.91
+xlam,ID,clean scalar,3014,ub,86.53,86.53,81.06,79.03
+xlam,ID,clean scalar,3014,mb,88.95,88.92,83.48,81.19
+xlam,Unseen,F all,5010,ub,81.92,81.86,81.82,79.08
+xlam,Unseen,F all,5010,mb,81.0,80.96,80.94,77.78
+xlam,Unseen,F not leaked,5010,ub,81.92,81.86,81.82,79.08
+xlam,Unseen,F not leaked,5010,mb,81.0,80.96,80.94,77.78
+xlam,Unseen,clean,4524,ub,84.64,84.57,84.55,81.63
+xlam,Unseen,clean,4524,mb,84.5,84.46,84.44,81.1
+xlam,Unseen,clean natural,1959,ub,85.81,85.66,85.66,82.34
+xlam,Unseen,clean natural,1959,mb,85.6,85.5,85.5,81.78
+xlam,Unseen,clean natural scalar,1959,ub,85.81,85.66,85.66,82.34
+xlam,Unseen,clean natural scalar,1959,mb,85.6,85.5,85.5,81.78
+xlam,Unseen,clean scalar,4524,ub,84.64,84.57,84.55,81.63
+xlam,Unseen,clean scalar,4524,mb,84.5,84.46,84.44,81.1
+xlam,Case,F all,6868,ub,80.2,80.18,78.09,76.47
+xlam,Case,F all,6868,mb,80.49,80.47,78.47,76.65
+xlam,Case,F not leaked,6868,ub,80.2,80.18,78.09,76.47
+xlam,Case,F not leaked,6868,mb,80.49,80.47,78.47,76.65
+xlam,Case,clean,5925,ub,81.92,81.91,79.63,77.89
+xlam,Case,clean,5925,mb,82.87,82.85,80.62,78.65
+xlam,Case,clean scalar,5526,ub,85.38,85.36,83.26,81.4
+xlam,Case,clean scalar,5526,mb,86.34,86.32,84.22,82.1

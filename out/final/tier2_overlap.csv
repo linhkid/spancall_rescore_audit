@@ -1,0 +1,17 @@
+corpus,subset,group,n,share_pct,system,committed
+hermes,F all,tool also in ID,962,79.9,ub,68.3
+hermes,F all,tool also in ID,962,79.9,mb,61.9
+hermes,F all,tool not in ID,242,20.1,ub,41.3
+hermes,F all,tool not in ID,242,20.1,mb,43.8
+hermes,clean,tool also in ID,77,42.3,ub,71.4
+hermes,clean,tool also in ID,77,42.3,mb,63.6
+hermes,clean,tool not in ID,105,57.7,ub,28.6
+hermes,clean,tool not in ID,105,57.7,mb,26.7
+xlam,F all,tool also in ID,0,0.0,ub,
+xlam,F all,tool also in ID,0,0.0,mb,
+xlam,F all,tool not in ID,5010,100.0,ub,81.8
+xlam,F all,tool not in ID,5010,100.0,mb,80.9
+xlam,clean,tool also in ID,0,0.0,ub,
+xlam,clean,tool also in ID,0,0.0,mb,
+xlam,clean,tool not in ID,4524,100.0,ub,84.5
+xlam,clean,tool not in ID,4524,100.0,mb,84.4

@@ -1,0 +1,56 @@
+{
+ "hermes": {
+  "A_adv_markers": {
+   "(\"'\ufffd'\", 'recent')": 54,
+   "(\"'\ufffd'\", 'utterance')": 36,
+   "(\"'\\\\u200b'\", 'recent')": 40,
+   "(\"'\\\\u200b'\", 'utterance')": 41
+  },
+  "A_clean_param_reasons": {
+   "OFF_WINDOW": 584,
+   "OK": 803,
+   "OBJECT_UNDECOMPOSED": 38,
+   "ABSENT": 11
+  },
+  "A_clean_row_reasons": {
+   "OFF_WINDOW": 264,
+   "OBJECT_UNDECOMPOSED": 9,
+   "OBJECT_UNDECOMPOSED + OFF_WINDOW": 10,
+   "ABSENT + OFF_WINDOW": 3,
+   "ABSENT": 1
+  },
+  "A_clean_complexity": {
+   "complex": 168,
+   "normal": 119
+  },
+  "A_adv_complexity": {
+   "normal": 106,
+   "complex": 65
+  }
+ },
+ "xlam": {
+  "A_adv_markers": {
+   "(\"'\ufffd'\", 'recent')": 48,
+   "(\"'\\\\u200b'\", 'recent')": 43,
+   "(\"'\\\\u200b'\", 'utterance')": 49,
+   "(\"'\ufffd'\", 'utterance')": 31
+  },
+  "A_clean_param_reasons": {
+   "OFF_WINDOW": 465,
+   "OK": 428,
+   "ABSENT": 1
+  },
+  "A_clean_row_reasons": {
+   "OFF_WINDOW": 286,
+   "ABSENT": 1
+  },
+  "A_clean_complexity": {
+   "normal": 119,
+   "complex": 168
+  },
+  "A_adv_complexity": {
+   "normal": 106,
+   "complex": 65
+  }
+ }
+}

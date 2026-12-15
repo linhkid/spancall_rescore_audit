@@ -1,0 +1,17 @@
+split,system,stored_count,recomputed,on_swap_rows,on_all_other_rows
+fair_hermes_eval,ub,0,0,0,0
+fair_hermes_eval,mb,0,0,0,0
+fair_hermes_eval,gemma_nr,47,47,46,1
+fair_hermes_eval,gemma_r,57,57,54,3
+fair_hermes_eval,gptoss_low,70,70,70,0
+fair_hermes_eval,gptoss_r,66,66,66,0
+fair_hermes_eval,qwen_nr,62,62,62,0
+fair_hermes_eval,qwen_r,47,47,46,1
+fair_xlam_eval,ub,10,10,7,3
+fair_xlam_eval,mb,12,12,11,1
+fair_xlam_eval,gemma_nr,120,120,120,0
+fair_xlam_eval,gemma_r,123,123,123,0
+fair_xlam_eval,gptoss_low,122,122,122,0
+fair_xlam_eval,gptoss_r,125,125,124,1
+fair_xlam_eval,qwen_nr,145,145,145,0
+fair_xlam_eval,qwen_r,123,123,123,0

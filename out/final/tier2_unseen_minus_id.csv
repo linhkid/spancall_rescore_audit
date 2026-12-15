@@ -1,0 +1,21 @@
+corpus,subset,system,n_unseen,n_id,diff_pp,lo,hi
+hermes,F all,ub,1204,1367,0.4,-4.46,5.26
+hermes,F all,mb,1204,1367,4.02,-0.89,8.73
+hermes,clean,ub,182,308,-3.3,-15.32,8.6
+hermes,clean,mb,182,308,-1.85,-13.61,9.94
+hermes,clean natural,ub,96,130,-4.71,-17.71,8.24
+hermes,clean natural,mb,96,130,-3.54,-15.9,9.36
+hermes,clean natural scalar,ub,46,63,-10.32,-29.3,8.32
+hermes,clean natural scalar,mb,46,63,0.38,-18.67,19.6
+hermes,clean scalar,ub,99,194,-8.28,-24.91,7.84
+hermes,clean scalar,mb,99,194,2.44,-14.0,18.37
+xlam,F all,ub,5010,4571,10.43,8.02,12.82
+xlam,F all,mb,5010,4571,7.87,5.42,10.29
+xlam,clean,ub,4524,3759,14.02,11.76,16.3
+xlam,clean,mb,4524,3759,11.79,9.56,14.04
+xlam,clean natural,ub,1959,1585,14.05,11.42,16.78
+xlam,clean natural,mb,1959,1585,11.62,8.9,14.18
+xlam,clean natural scalar,ub,1959,1252,2.75,0.15,5.39
+xlam,clean natural scalar,mb,1959,1252,-0.28,-2.8,2.27
+xlam,clean scalar,ub,4524,3014,3.49,1.26,5.72
+xlam,clean scalar,mb,4524,3014,0.96,-1.25,3.12

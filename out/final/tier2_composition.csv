@@ -1,0 +1,7 @@
+corpus,file,rows,F,source_examples_F,dup_id_rows_pct,leaked_pct,complex_pct,kind_natural,kind_shuffle,kind_case,kind_swap
+hermes,ID,1829,1367,1302,2.6,69.1,14.6,448,450,281,188
+hermes,Unseen,1599,1204,473,68.4,83.5,15.7,473,412,232,87
+hermes,Case,1342,1341,983,19.1,70.6,11.4,0,0,1145,196
+xlam,ID,6811,4571,4251,2.5,0.0,16.8,1585,1120,1054,812
+xlam,Unseen,7227,5010,1959,45.2,0.0,0.0,1959,1132,1433,486
+xlam,Case,6876,6868,4489,24.6,0.0,6.0,0,0,5925,943

@@ -1,0 +1,10 @@
+corpus,rows,n,v3.3 ModernBERT-4K,v4 ModernBERT-8K,v4 UltraBERT-32K
+hermes,"all extractable rows, paper metric",1277,74.3,60.1,68.7
+hermes,"all extractable rows, committed only",1277,70.9,56.3,65.2
+hermes,"rows whose gold is valid, committed only",484,51.0,40.9,56.6
+hermes,"gold invalid for the last turn, committed only",645,88.4,69.6,73.2
+hermes,"swap rows, benchmark gold, committed only",148,59.5,48.6,58.1
+xlam,"all extractable rows, paper metric",1277,76.6,79.1,76.6
+xlam,"all extractable rows, committed only",1277,72.7,75.2,72.2
+xlam,"rows whose gold is valid, committed only",1056,73.4,75.1,71.9
+xlam,"swap rows, benchmark gold, committed only",221,69.7,75.6,73.8

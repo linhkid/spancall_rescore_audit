@@ -1,0 +1,61 @@
+corpus,subset,n,backbone,scenario,commit_pct,exact_pct,precision_pct,new_commits,new_correct,new_wrong
+hermes,F all,1277,ub,as stored,90.68,65.15,71.85,0,0,0
+hermes,F all,1277,ub,F1,93.81,68.29,72.79,40,40,0
+hermes,F all,1277,ub,F2,90.68,65.15,71.85,0,0,0
+hermes,F all,1277,ub,F1+F2,93.81,68.29,72.79,40,40,0
+hermes,F all,1277,ub,F3 ceiling (extra),,3.05,,39,39,
+hermes,F all,1277,mb,as stored,87.94,56.3,64.02,0,0,0
+hermes,F all,1277,mb,F1,91.07,59.36,65.18,40,39,1
+hermes,F all,1277,mb,F2,87.94,56.3,64.02,0,0,0
+hermes,F all,1277,mb,F1+F2,91.07,59.36,65.18,40,39,1
+hermes,F all,1277,mb,F3 ceiling (extra),,5.72,,73,73,
+hermes,F clean,258,ub,as stored,86.82,53.49,61.61,0,0,0
+hermes,F clean,258,ub,F1,95.35,62.02,65.04,22,22,0
+hermes,F clean,258,ub,F2,86.82,53.49,61.61,0,0,0
+hermes,F clean,258,ub,F1+F2,95.35,62.02,65.04,22,22,0
+hermes,F clean,258,ub,F3 ceiling (extra),,0.0,,0,0,
+hermes,F clean,258,mb,as stored,84.88,45.74,53.88,0,0,0
+hermes,F clean,258,mb,F1,93.8,54.26,57.85,23,22,1
+hermes,F clean,258,mb,F2,84.88,45.74,53.88,0,0,0
+hermes,F clean,258,mb,F1+F2,93.8,54.26,57.85,23,22,1
+hermes,F clean,258,mb,F3 ceiling (extra),,0.0,,0,0,
+hermes,A all,458,ub,as stored,65.5,17.25,26.33,0,0,0
+hermes,A all,458,ub,F1,69.43,17.69,25.47,18,2,16
+hermes,A all,458,ub,F2,65.5,17.25,26.33,0,0,0
+hermes,A all,458,ub,F1+F2,69.43,17.69,25.47,18,2,16
+hermes,A all,458,ub,F3 ceiling (extra),,0.0,,0,0,
+hermes,A all,458,mb,as stored,64.85,14.63,22.56,0,0,0
+hermes,A all,458,mb,F1,72.93,15.28,20.96,37,3,34
+hermes,A all,458,mb,F2,64.85,14.63,22.56,0,0,0
+hermes,A all,458,mb,F1+F2,72.93,15.28,20.96,37,3,34
+hermes,A all,458,mb,F3 ceiling (extra),,0.0,,0,0,
+xlam,F all,1277,ub,as stored,86.92,72.2,83.06,0,0,0
+xlam,F all,1277,ub,F1,90.76,76.04,83.78,49,49,0
+xlam,F all,1277,ub,F2,94.13,75.72,80.45,92,45,47
+xlam,F all,1277,ub,F1+F2,97.96,79.56,81.22,141,94,47
+xlam,F all,1277,ub,F3 ceiling (extra),,0.0,,0,0,
+xlam,F all,1277,mb,as stored,87.94,75.18,85.49,0,0,0
+xlam,F all,1277,mb,F1,91.78,79.01,86.09,49,49,0
+xlam,F all,1277,mb,F2,94.68,78.78,83.21,86,46,40
+xlam,F all,1277,mb,F1+F2,98.51,82.62,83.86,135,95,40
+xlam,F all,1277,mb,F3 ceiling (extra),,0.0,,0,0,
+xlam,F clean,1056,ub,as stored,86.93,71.88,82.68,0,0,0
+xlam,F clean,1056,ub,F1,91.38,76.33,83.52,47,47,0
+xlam,F clean,1056,ub,F2,93.09,75.09,80.67,65,34,31
+xlam,F clean,1056,ub,F1+F2,97.54,79.55,81.55,112,81,31
+xlam,F clean,1056,ub,F3 ceiling (extra),,0.0,,0,0,
+xlam,F clean,1056,mb,as stored,88.07,75.09,85.27,0,0,0
+xlam,F clean,1056,mb,F1,92.52,79.55,85.98,47,47,0
+xlam,F clean,1056,mb,F2,93.75,78.41,83.64,60,35,25
+xlam,F clean,1056,mb,F1+F2,98.2,82.86,84.38,107,82,25
+xlam,F clean,1056,mb,F3 ceiling (extra),,0.0,,0,0,
+xlam,A all,458,ub,as stored,66.38,14.19,21.38,0,0,0
+xlam,A all,458,ub,F1,67.47,14.63,21.68,5,2,3
+xlam,A all,458,ub,F2,80.79,15.28,18.92,66,5,61
+xlam,A all,458,ub,F1+F2,82.53,15.94,19.31,74,8,66
+xlam,A all,458,ub,F3 ceiling (extra),,0.0,,0,0,
+xlam,A all,458,mb,as stored,69.0,14.63,21.2,0,0,0
+xlam,A all,458,mb,F1,70.52,15.07,21.36,7,2,5
+xlam,A all,458,mb,F2,83.62,15.28,18.28,67,3,64
+xlam,A all,458,mb,F1+F2,86.03,15.94,18.53,78,6,72
+xlam,A all,458,mb,F3 ceiling (extra),,0.0,,0,0,

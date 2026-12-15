@@ -1,0 +1,11 @@
+{
+ "('fair_xlam_eval', 'ub', 'rows with type_mismatch')": 161,
+ "('fair_xlam_eval', 'ub', 'repaired, passes margin gate')": 158,
+ "('fair_xlam_eval', 'ub', 'repaired, but an optional value had been dropped earlier (cast failure may remain)')": 30,
+ "('fair_xlam_eval', 'ub', 'repaired, margin exactly 0')": 3,
+ "('fair_xlam_eval', 'mb', 'rows with type_mismatch')": 159,
+ "('fair_xlam_eval', 'mb', 'repaired, passes margin gate')": 153,
+ "('fair_xlam_eval', 'mb', 'repaired, but an optional value had been dropped earlier (cast failure may remain)')": 28,
+ "('fair_xlam_eval', 'mb', 'repaired, margin exactly 0')": 4,
+ "('fair_xlam_eval', 'mb', 'repaired, but margin gate still refuses')": 2
+}

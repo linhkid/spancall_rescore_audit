@@ -1,0 +1,13 @@
+set,corpus,backbone,n,committed,precision_pct,auroc_conf,auroc_margin,committed_scalar_tools,precision_scalar_pct,auroc_conf_scalar
+clean F,hermes,ub,258,224,61.6,0.815,0.82,149,75.2,0.885
+clean F,hermes,mb,258,219,53.9,0.833,0.836,144,68.1,0.927
+clean F,xlam,ub,1056,918,82.7,0.633,0.617,777,92.7,0.749
+clean F,xlam,mb,1056,930,85.3,0.587,0.538,781,95.5,0.708
+clean F + clean A,hermes,ub,528,372,37.9,0.831,0.816,221,52.0,0.884
+clean F + clean A,hermes,mb,528,366,33.6,0.853,0.836,222,45.9,0.928
+clean F + clean A,xlam,ub,1343,1083,70.9,0.74,0.746,851,85.3,0.771
+clean F + clean A,xlam,mb,1343,1107,72.7,0.719,0.719,857,88.0,0.72
+ALL F (uncorrected),hermes,ub,1277,1158,71.8,0.833,0.873,1000,77.6,0.866
+ALL F (uncorrected),hermes,mb,1277,1123,64.0,0.864,0.876,970,69.9,0.899
+ALL F (uncorrected),xlam,ub,1277,1110,83.1,0.643,0.643,964,91.4,0.775
+ALL F (uncorrected),xlam,mb,1277,1123,85.5,0.611,0.57,969,94.0,0.784

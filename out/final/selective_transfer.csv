@@ -1,0 +1,145 @@
+set,mode,backbone,llm,chosen_on,tested_on,threshold,diff_pp,lo,hi,llm_share_pct,token_saving_pct
+clean F,router,ub,gemma_nr,hermes,xlam,0.9,-5.78,-7.95,-3.67,24.1,72.5
+clean F,router,ub,gemma_nr,xlam,hermes,0.995,0.78,-1.56,3.11,64.0,29.4
+clean F,router,ub,gemma_r,hermes,xlam,0.99,-6.44,-8.44,-4.44,32.7,65.7
+clean F,router,ub,gemma_r,xlam,hermes,0.995,0.0,-2.32,2.31,64.0,29.2
+clean F,router,ub,gptoss_low,hermes,xlam,0.9,-2.27,-4.73,0.19,24.1,77.4
+clean F,router,ub,gptoss_low,xlam,hermes,0.995,1.55,-0.78,3.91,64.0,30.4
+clean F,router,ub,gptoss_r,hermes,xlam,0.85,-3.98,-6.24,-1.7,22.4,77.6
+clean F,router,ub,gptoss_r,xlam,hermes,0.995,3.1,0.0,6.23,64.0,30.2
+clean F,router,ub,qwen_nr,hermes,xlam,0.95,-5.78,-7.95,-3.63,25.7,71.3
+clean F,router,ub,qwen_nr,xlam,hermes,0.995,0.0,-2.31,2.32,64.0,30.9
+clean F,router,ub,qwen_r,hermes,xlam,0.9,-5.21,-7.39,-3.02,24.1,75.3
+clean F,router,ub,qwen_r,xlam,hermes,0.995,0.39,-1.94,2.71,64.0,30.3
+clean F,router,mb,gemma_nr,hermes,xlam,0.99,-4.45,-6.24,-2.67,43.0,52.9
+clean F,router,mb,gemma_nr,xlam,hermes,0.995,-0.39,-2.34,1.56,72.1,23.0
+clean F,router,mb,gemma_r,hermes,xlam,0.995,-3.69,-5.22,-2.27,52.7,42.8
+clean F,router,mb,gemma_r,xlam,hermes,0.995,-1.55,-3.5,0.0,72.1,22.9
+clean F,router,mb,gptoss_low,hermes,xlam,0.995,-1.89,-3.61,-0.19,52.7,42.6
+clean F,router,mb,gptoss_low,xlam,hermes,0.995,-0.78,-3.09,1.17,72.1,23.6
+clean F,router,mb,gptoss_r,hermes,xlam,0.98,-3.41,-5.46,-1.42,35.2,64.0
+clean F,router,mb,gptoss_r,xlam,hermes,0.995,0.0,-2.33,2.33,72.1,23.2
+clean F,router,mb,qwen_nr,hermes,xlam,0.995,-3.12,-4.71,-1.61,52.7,44.2
+clean F,router,mb,qwen_nr,xlam,hermes,0.995,-1.55,-3.5,0.0,72.1,24.0
+clean F,router,mb,qwen_r,hermes,xlam,0.995,-3.12,-4.72,-1.6,52.7,45.4
+clean F,router,mb,qwen_r,xlam,hermes,0.995,-1.94,-3.88,-0.39,72.1,23.6
+clean F,router_schema,ub,gemma_nr,hermes,xlam,0.9,0.19,-1.13,1.51,32.7,62.6
+clean F,router_schema,ub,gemma_nr,xlam,hermes,0.5,-8.14,-12.5,-3.86,44.2,56.8
+clean F,router_schema,ub,gemma_r,hermes,xlam,0.97,-0.09,-1.33,1.14,35.5,61.8
+clean F,router_schema,ub,gemma_r,xlam,hermes,0.5,-10.08,-14.34,-5.84,44.2,55.1
+clean F,router_schema,ub,gptoss_low,hermes,xlam,0.9,3.79,2.0,5.52,32.7,68.7
+clean F,router_schema,ub,gptoss_low,xlam,hermes,0.0,-11.63,-16.28,-7.0,42.2,58.6
+clean F,router_schema,ub,gptoss_r,hermes,xlam,0.85,2.27,0.76,3.82,31.2,68.0
+clean F,router_schema,ub,gptoss_r,xlam,hermes,0.0,-9.69,-14.67,-4.69,42.2,58.3
+clean F,router_schema,ub,qwen_nr,hermes,xlam,0.95,0.66,-0.66,2.07,33.9,62.2
+clean F,router_schema,ub,qwen_nr,xlam,hermes,0.0,-10.85,-15.23,-6.59,42.2,58.8
+clean F,router_schema,ub,qwen_r,hermes,xlam,0.9,0.95,-0.38,2.35,32.7,65.4
+clean F,router_schema,ub,qwen_r,xlam,hermes,0.0,-11.24,-15.95,-6.59,42.2,58.8
+clean F,router_schema,mb,gemma_nr,hermes,xlam,0.9,1.52,0.28,2.75,33.4,62.3
+clean F,router_schema,mb,gemma_nr,xlam,hermes,0.0,-13.95,-19.38,-8.91,44.2,56.2
+clean F,router_schema,mb,gemma_r,hermes,xlam,0.995,0.0,-0.85,0.85,57.0,38.2
+clean F,router_schema,mb,gemma_r,xlam,hermes,0.0,-15.89,-20.93,-11.2,44.2,55.3
+clean F,router_schema,mb,gptoss_low,hermes,xlam,0.95,4.55,2.95,6.13,36.7,61.0
+clean F,router_schema,mb,gptoss_low,xlam,hermes,0.0,-15.12,-20.31,-10.12,44.2,56.0
+clean F,router_schema,mb,gptoss_r,hermes,xlam,0.9,3.22,1.81,4.67,33.4,65.8
+clean F,router_schema,mb,gptoss_r,xlam,hermes,0.0,-13.18,-18.53,-8.14,44.2,55.6
+clean F,router_schema,mb,qwen_nr,hermes,xlam,0.95,1.8,0.57,3.04,36.7,59.5
+clean F,router_schema,mb,qwen_nr,xlam,hermes,0.0,-14.73,-19.92,-9.73,44.2,56.1
+clean F,router_schema,mb,qwen_r,hermes,xlam,0.995,0.47,-0.47,1.42,57.0,40.7
+clean F,router_schema,mb,qwen_r,xlam,hermes,0.0,-14.73,-19.84,-9.69,44.2,56.1
+clean F + clean A,router,ub,gemma_nr,hermes,xlam,0.99,-5.96,-7.63,-4.26,44.8,50.5
+clean F + clean A,router,ub,gemma_nr,xlam,hermes,0.995,0.38,-0.76,1.52,82.4,10.2
+clean F + clean A,router,ub,gemma_r,hermes,xlam,0.99,-6.18,-7.83,-4.47,44.8,47.3
+clean F + clean A,router,ub,gemma_r,xlam,hermes,0.995,0.0,-0.95,1.13,82.4,8.0
+clean F + clean A,router,ub,gptoss_low,hermes,xlam,0.99,-3.43,-5.29,-1.49,44.8,55.3
+clean F + clean A,router,ub,gptoss_low,xlam,hermes,0.995,0.76,-0.38,1.9,82.4,9.6
+clean F + clean A,router,ub,gptoss_r,hermes,xlam,0.98,-4.69,-6.53,-2.84,41.0,56.7
+clean F + clean A,router,ub,gptoss_r,xlam,hermes,0.995,1.52,0.0,3.03,82.4,9.8
+clean F + clean A,router,ub,qwen_nr,hermes,xlam,0.99,-5.73,-7.43,-4.02,44.8,51.4
+clean F + clean A,router,ub,qwen_nr,xlam,hermes,0.995,0.0,-0.95,0.96,82.4,11.0
+clean F + clean A,router,ub,qwen_r,hermes,xlam,0.99,-5.58,-7.29,-3.88,44.8,52.4
+clean F + clean A,router,ub,qwen_r,xlam,hermes,0.995,0.19,-0.94,1.33,82.4,11.4
+clean F + clean A,router,mb,gemma_nr,hermes,xlam,0.98,-5.14,-6.83,-3.5,46.4,49.8
+clean F + clean A,router,mb,gemma_nr,xlam,hermes,0.995,-0.38,-1.51,0.57,86.0,8.2
+clean F + clean A,router,mb,gemma_r,hermes,xlam,0.995,-3.72,-4.99,-2.46,61.0,31.1
+clean F + clean A,router,mb,gemma_r,xlam,hermes,0.995,-0.95,-2.07,0.0,86.0,6.4
+clean F + clean A,router,mb,gptoss_low,hermes,xlam,0.99,-3.2,-4.84,-1.56,52.9,42.1
+clean F + clean A,router,mb,gptoss_low,xlam,hermes,0.995,-0.38,-1.51,0.57,86.0,7.6
+clean F + clean A,router,mb,gptoss_r,hermes,xlam,0.98,-3.8,-5.51,-2.09,46.4,50.9
+clean F + clean A,router,mb,gptoss_r,xlam,hermes,0.995,-0.19,-1.5,0.95,86.0,7.8
+clean F + clean A,router,mb,qwen_nr,hermes,xlam,0.99,-4.54,-6.01,-3.05,52.9,43.5
+clean F + clean A,router,mb,qwen_nr,xlam,hermes,0.995,-1.14,-2.27,-0.19,86.0,8.8
+clean F + clean A,router,mb,qwen_r,hermes,xlam,0.995,-3.35,-4.69,-2.02,61.0,36.2
+clean F + clean A,router,mb,qwen_r,xlam,hermes,0.995,-1.33,-2.45,-0.38,86.0,9.1
+clean F + clean A,router_schema,ub,gemma_nr,hermes,xlam,0.98,-1.49,-2.62,-0.37,48.1,47.3
+clean F + clean A,router_schema,ub,gemma_nr,xlam,hermes,0.995,0.38,-0.56,1.33,83.9,9.5
+clean F + clean A,router_schema,ub,gemma_r,hermes,xlam,0.99,-1.12,-2.15,-0.07,51.6,40.2
+clean F + clean A,router_schema,ub,gemma_r,xlam,hermes,0.995,0.0,-0.76,0.76,83.9,7.5
+clean F + clean A,router_schema,ub,gptoss_low,hermes,xlam,0.98,1.12,-0.37,2.54,48.1,52.5
+clean F + clean A,router_schema,ub,gptoss_low,xlam,hermes,0.0,-14.96,-18.41,-11.64,58.1,26.5
+clean F + clean A,router_schema,ub,gptoss_r,hermes,xlam,0.98,0.6,-0.6,1.86,48.1,49.2
+clean F + clean A,router_schema,ub,gptoss_r,xlam,hermes,0.6,-12.12,-15.44,-8.83,62.1,23.8
+clean F + clean A,router_schema,ub,qwen_nr,hermes,xlam,0.99,-0.67,-1.72,0.37,51.6,44.2
+clean F + clean A,router_schema,ub,qwen_nr,xlam,hermes,0.9,-6.63,-8.94,-4.36,72.9,17.4
+clean F + clean A,router_schema,ub,qwen_r,hermes,xlam,0.99,-0.52,-1.63,0.59,51.6,45.1
+clean F + clean A,router_schema,ub,qwen_r,xlam,hermes,0.95,-4.92,-7.16,-2.83,75.2,16.5
+clean F + clean A,router_schema,mb,gemma_nr,hermes,xlam,0.97,-0.74,-1.86,0.3,50.4,44.7
+clean F + clean A,router_schema,mb,gemma_nr,xlam,hermes,0.9,-3.22,-5.46,-1.13,76.9,13.6
+clean F + clean A,router_schema,mb,gemma_r,hermes,xlam,0.98,-0.74,-1.71,0.22,52.9,37.8
+clean F + clean A,router_schema,mb,gemma_r,xlam,hermes,0.9,-4.17,-6.23,-2.27,76.9,10.5
+clean F + clean A,router_schema,mb,gptoss_low,hermes,xlam,0.97,1.94,0.59,3.28,50.4,47.2
+clean F + clean A,router_schema,mb,gptoss_low,xlam,hermes,0.0,-16.29,-19.92,-12.76,58.0,26.4
+clean F + clean A,router_schema,mb,gptoss_r,hermes,xlam,0.97,1.12,-0.07,2.3,50.4,46.2
+clean F + clean A,router_schema,mb,gptoss_r,xlam,hermes,0.0,-15.91,-19.51,-12.38,58.0,27.3
+clean F + clean A,router_schema,mb,qwen_nr,hermes,xlam,0.98,0.07,-0.97,1.12,52.9,43.5
+clean F + clean A,router_schema,mb,qwen_nr,xlam,hermes,0.8,-10.23,-13.23,-7.34,69.9,19.1
+clean F + clean A,router_schema,mb,qwen_r,hermes,xlam,0.99,-0.37,-1.41,0.6,58.2,38.7
+clean F + clean A,router_schema,mb,qwen_r,xlam,hermes,0.8,-10.42,-13.42,-7.49,69.9,19.9
+ALL F (uncorrected),router,ub,gemma_nr,hermes,xlam,0.0,2.19,-0.55,4.98,13.1,87.1
+ALL F (uncorrected),router,ub,gemma_nr,xlam,hermes,0.0,30.07,26.35,33.73,9.3,91.1
+ALL F (uncorrected),router,ub,gemma_r,hermes,xlam,0.0,2.51,-0.31,5.3,13.1,86.6
+ALL F (uncorrected),router,ub,gemma_r,xlam,hermes,0.0,32.03,28.33,35.71,9.3,91.3
+ALL F (uncorrected),router,ub,gptoss_low,hermes,xlam,0.0,6.42,3.47,9.27,13.1,87.5
+ALL F (uncorrected),router,ub,gptoss_low,xlam,hermes,0.0,29.84,26.15,33.46,9.3,91.2
+ALL F (uncorrected),router,ub,gptoss_r,hermes,xlam,0.0,4.78,1.89,7.57,13.1,86.8
+ALL F (uncorrected),router,ub,gptoss_r,xlam,hermes,0.0,29.52,25.88,33.15,9.3,91.4
+ALL F (uncorrected),router,ub,qwen_nr,hermes,xlam,0.0,3.45,0.55,6.29,13.1,85.0
+ALL F (uncorrected),router,ub,qwen_nr,xlam,hermes,0.0,33.05,29.45,36.58,9.3,91.2
+ALL F (uncorrected),router,ub,qwen_r,hermes,xlam,0.0,2.9,0.08,5.68,13.1,86.6
+ALL F (uncorrected),router,ub,qwen_r,xlam,hermes,0.0,30.46,26.77,34.12,9.3,90.9
+ALL F (uncorrected),router,mb,gemma_nr,hermes,xlam,0.0,4.39,1.64,7.17,12.1,88.2
+ALL F (uncorrected),router,mb,gemma_nr,xlam,hermes,0.0,24.28,20.34,28.16,12.1,88.9
+ALL F (uncorrected),router,mb,gemma_r,hermes,xlam,0.0,4.7,1.89,7.44,12.1,87.6
+ALL F (uncorrected),router,mb,gemma_r,xlam,hermes,0.0,25.84,21.94,29.78,12.1,89.7
+ALL F (uncorrected),router,mb,gptoss_low,hermes,xlam,0.0,8.69,5.78,11.6,12.1,88.5
+ALL F (uncorrected),router,mb,gptoss_low,xlam,hermes,0.0,23.88,19.98,27.75,12.1,89.0
+ALL F (uncorrected),router,mb,gptoss_r,hermes,xlam,0.0,6.97,4.08,9.79,12.1,87.8
+ALL F (uncorrected),router,mb,gptoss_r,xlam,hermes,0.0,23.41,19.49,27.31,12.1,89.6
+ALL F (uncorrected),router,mb,qwen_nr,hermes,xlam,0.0,5.48,2.61,8.31,12.1,86.0
+ALL F (uncorrected),router,mb,qwen_nr,xlam,hermes,0.0,26.86,23.05,30.6,12.1,89.0
+ALL F (uncorrected),router,mb,qwen_r,hermes,xlam,0.0,4.93,2.1,7.64,12.1,87.6
+ALL F (uncorrected),router,mb,qwen_r,xlam,hermes,0.0,24.51,20.6,28.43,12.1,88.9
+ALL F (uncorrected),router_schema,ub,gemma_nr,hermes,xlam,0.0,9.01,6.86,11.17,24.5,74.7
+ALL F (uncorrected),router_schema,ub,gemma_nr,xlam,hermes,0.0,32.81,29.5,36.15,21.7,77.8
+ALL F (uncorrected),router_schema,ub,gemma_r,hermes,xlam,0.0,9.16,6.99,11.36,24.5,74.6
+ALL F (uncorrected),router_schema,ub,gemma_r,xlam,hermes,0.0,33.59,30.27,36.93,21.7,79.8
+ALL F (uncorrected),router_schema,ub,gptoss_low,hermes,xlam,0.0,12.84,10.49,15.13,24.5,76.4
+ALL F (uncorrected),router_schema,ub,gptoss_low,xlam,hermes,0.0,32.5,29.18,35.81,21.7,77.8
+ALL F (uncorrected),router_schema,ub,gptoss_r,hermes,xlam,0.0,11.35,9.08,13.58,24.5,75.1
+ALL F (uncorrected),router_schema,ub,gptoss_r,xlam,hermes,0.0,32.11,28.79,35.42,21.7,78.5
+ALL F (uncorrected),router_schema,ub,qwen_nr,hermes,xlam,0.0,10.18,7.96,12.41,24.5,72.7
+ALL F (uncorrected),router_schema,ub,qwen_nr,xlam,hermes,0.0,34.3,31.1,37.56,21.7,78.2
+ALL F (uncorrected),router_schema,ub,qwen_r,hermes,xlam,0.0,9.71,7.54,11.9,24.5,74.3
+ALL F (uncorrected),router_schema,ub,qwen_r,xlam,hermes,0.0,32.58,29.23,35.93,21.7,77.9
+ALL F (uncorrected),router_schema,mb,gemma_nr,hermes,xlam,0.0,11.2,9.09,13.32,24.1,75.1
+ALL F (uncorrected),router_schema,mb,gemma_nr,xlam,hermes,0.0,27.96,24.41,31.49,24.0,75.6
+ALL F (uncorrected),router_schema,mb,gemma_r,hermes,xlam,0.0,11.35,9.19,13.51,24.1,74.9
+ALL F (uncorrected),router_schema,mb,gemma_r,xlam,hermes,0.0,28.58,25.06,32.18,24.0,78.8
+ALL F (uncorrected),router_schema,mb,gptoss_low,hermes,xlam,0.0,15.11,12.8,17.44,24.1,76.7
+ALL F (uncorrected),router_schema,mb,gptoss_low,xlam,hermes,0.0,27.49,23.94,31.03,24.0,75.8
+ALL F (uncorrected),router_schema,mb,gptoss_r,hermes,xlam,0.0,13.63,11.36,15.83,24.1,75.4
+ALL F (uncorrected),router_schema,mb,gptoss_r,xlam,hermes,0.0,26.94,23.43,30.53,24.0,76.7
+ALL F (uncorrected),router_schema,mb,qwen_nr,hermes,xlam,0.0,12.37,10.22,14.56,24.1,73.1
+ALL F (uncorrected),router_schema,mb,qwen_nr,xlam,hermes,0.0,29.21,25.78,32.63,24.0,76.1
+ALL F (uncorrected),router_schema,mb,qwen_r,hermes,xlam,0.0,11.9,9.75,14.03,24.1,74.7
+ALL F (uncorrected),router_schema,mb,qwen_r,xlam,hermes,0.0,27.49,23.94,31.08,24.0,76.0

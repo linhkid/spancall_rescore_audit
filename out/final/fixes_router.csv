@@ -1,0 +1,97 @@
+corpus,n,mode,backbone,llm,scenario,acc_pct,llm_pct,llm_share_pct,token_saving_pct
+hermes,258,router,ub,gemma_nr,as stored,65.5,87.98,13.18,89.87
+hermes,258,router,ub,gemma_nr,F1+F2,65.5,87.98,4.65,94.01
+hermes,258,router,ub,gemma_r,as stored,65.12,88.76,13.18,89.82
+hermes,258,router,ub,gemma_r,F1+F2,65.5,88.76,4.65,94.23
+hermes,258,router,ub,gptoss_low,as stored,64.73,87.21,13.18,89.2
+hermes,258,router,ub,gptoss_low,F1+F2,65.5,87.21,4.65,94.2
+hermes,258,router,ub,gptoss_r,as stored,65.12,85.27,13.18,89.32
+hermes,258,router,ub,gptoss_r,F1+F2,65.5,85.27,4.65,94.12
+hermes,258,router,ub,qwen_nr,as stored,65.5,85.66,13.18,89.38
+hermes,258,router,ub,qwen_nr,F1+F2,65.5,85.66,4.65,94.39
+hermes,258,router,ub,qwen_r,as stored,64.73,87.6,13.18,88.8
+hermes,258,router,ub,qwen_r,F1+F2,65.5,87.6,4.65,93.89
+hermes,258,router,mb,gemma_nr,as stored,58.91,87.98,15.12,88.8
+hermes,258,router,mb,gemma_nr,F1+F2,58.53,87.98,6.2,93.4
+hermes,258,router,mb,gemma_r,as stored,58.53,88.76,15.12,88.11
+hermes,258,router,mb,gemma_r,F1+F2,58.53,88.76,6.2,92.98
+hermes,258,router,mb,gptoss_low,as stored,58.53,87.21,15.12,88.0
+hermes,258,router,mb,gptoss_low,F1+F2,58.91,87.21,6.2,93.47
+hermes,258,router,mb,gptoss_r,as stored,58.91,85.27,15.12,88.17
+hermes,258,router,mb,gptoss_r,F1+F2,58.91,85.27,6.2,93.42
+hermes,258,router,mb,qwen_nr,as stored,58.91,85.66,15.12,88.1
+hermes,258,router,mb,qwen_nr,F1+F2,58.53,85.66,6.2,93.53
+hermes,258,router,mb,qwen_r,as stored,58.53,87.6,15.12,87.76
+hermes,258,router,mb,qwen_r,F1+F2,58.91,87.6,6.2,93.26
+hermes,258,router_schema,ub,gemma_nr,as stored,77.91,87.98,42.25,59.23
+hermes,258,router_schema,ub,gemma_nr,F1+F2,77.91,87.98,33.72,63.37
+hermes,258,router_schema,ub,gemma_r,as stored,76.74,88.76,42.25,58.33
+hermes,258,router_schema,ub,gemma_r,F1+F2,77.13,88.76,33.72,62.73
+hermes,258,router_schema,ub,gptoss_low,as stored,75.58,87.21,42.25,58.63
+hermes,258,router_schema,ub,gptoss_low,F1+F2,76.36,87.21,33.72,63.63
+hermes,258,router_schema,ub,gptoss_r,as stored,75.58,85.27,42.25,58.26
+hermes,258,router_schema,ub,gptoss_r,F1+F2,75.97,85.27,33.72,63.06
+hermes,258,router_schema,ub,qwen_nr,as stored,74.81,85.66,42.25,58.84
+hermes,258,router_schema,ub,qwen_nr,F1+F2,74.81,85.66,33.72,63.85
+hermes,258,router_schema,ub,qwen_r,as stored,76.36,87.6,42.25,58.84
+hermes,258,router_schema,ub,qwen_r,F1+F2,77.13,87.6,33.72,63.93
+hermes,258,router_schema,mb,gemma_nr,as stored,74.03,87.98,44.19,56.25
+hermes,258,router_schema,mb,gemma_nr,F1+F2,73.64,87.98,35.27,60.85
+hermes,258,router_schema,mb,gemma_r,as stored,72.87,88.76,44.19,55.3
+hermes,258,router_schema,mb,gemma_r,F1+F2,72.87,88.76,35.27,60.17
+hermes,258,router_schema,mb,gptoss_low,as stored,72.09,87.21,44.19,55.98
+hermes,258,router_schema,mb,gptoss_low,F1+F2,72.48,87.21,35.27,61.45
+hermes,258,router_schema,mb,gptoss_r,as stored,72.09,85.27,44.19,55.57
+hermes,258,router_schema,mb,gptoss_r,F1+F2,72.09,85.27,35.27,60.82
+hermes,258,router_schema,mb,qwen_nr,as stored,70.93,85.66,44.19,56.06
+hermes,258,router_schema,mb,qwen_nr,F1+F2,70.54,85.66,35.27,61.49
+hermes,258,router_schema,mb,qwen_r,as stored,72.87,87.6,44.19,56.07
+hermes,258,router_schema,mb,qwen_r,F1+F2,73.26,87.6,35.27,61.57
+xlam,1056,router,ub,gemma_nr,as stored,83.24,92.23,13.07,87.26
+xlam,1056,router,ub,gemma_nr,F1+F2,81.72,92.23,2.46,97.47
+xlam,1056,router,ub,gemma_r,as stored,83.24,92.14,13.07,86.35
+xlam,1056,router,ub,gemma_r,F1+F2,81.72,92.14,2.46,97.05
+xlam,1056,router,ub,gptoss_low,as stored,81.82,86.36,13.07,87.88
+xlam,1056,router,ub,gptoss_low,F1+F2,81.63,86.36,2.46,97.68
+xlam,1056,router,ub,gptoss_r,as stored,82.01,88.45,13.07,87.07
+xlam,1056,router,ub,gptoss_r,F1+F2,81.63,88.45,2.46,97.5
+xlam,1056,router,ub,qwen_nr,as stored,83.62,91.76,13.07,84.59
+xlam,1056,router,ub,qwen_nr,F1+F2,81.82,91.76,2.46,94.87
+xlam,1056,router,ub,qwen_r,as stored,83.62,91.67,13.07,86.76
+xlam,1056,router,ub,qwen_r,F1+F2,81.72,91.67,2.46,97.34
+xlam,1056,router,mb,gemma_nr,as stored,85.51,92.23,11.93,88.46
+xlam,1056,router,mb,gemma_nr,F1+F2,84.38,92.23,1.8,98.26
+xlam,1056,router,mb,gemma_r,as stored,85.51,92.14,11.93,87.56
+xlam,1056,router,mb,gemma_r,F1+F2,84.38,92.14,1.8,97.84
+xlam,1056,router,mb,gptoss_low,as stored,84.19,86.36,11.93,88.95
+xlam,1056,router,mb,gptoss_low,F1+F2,84.28,86.36,1.8,98.34
+xlam,1056,router,mb,gptoss_r,as stored,84.28,88.45,11.93,88.23
+xlam,1056,router,mb,gptoss_r,F1+F2,84.19,88.45,1.8,98.22
+xlam,1056,router,mb,qwen_nr,as stored,85.7,91.76,11.93,85.76
+xlam,1056,router,mb,qwen_nr,F1+F2,84.28,91.76,1.8,95.63
+xlam,1056,router,mb,qwen_r,as stored,85.7,91.67,11.93,87.94
+xlam,1056,router,mb,qwen_r,F1+F2,84.19,91.67,1.8,98.09
+xlam,1056,router_schema,ub,gemma_nr,as stored,91.19,92.23,26.42,72.68
+xlam,1056,router_schema,ub,gemma_nr,F1+F2,89.68,92.23,15.81,82.89
+xlam,1056,router_schema,ub,gemma_r,as stored,91.1,92.14,26.42,70.97
+xlam,1056,router_schema,ub,gemma_r,F1+F2,89.58,92.14,15.81,81.67
+xlam,1056,router_schema,ub,gptoss_low,as stored,89.39,86.36,26.42,74.82
+xlam,1056,router_schema,ub,gptoss_low,F1+F2,89.2,86.36,15.81,84.63
+xlam,1056,router_schema,ub,gptoss_r,as stored,89.77,88.45,26.42,72.94
+xlam,1056,router_schema,ub,gptoss_r,F1+F2,89.39,88.45,15.81,83.37
+xlam,1056,router_schema,ub,qwen_nr,as stored,91.48,91.76,26.42,70.2
+xlam,1056,router_schema,ub,qwen_nr,F1+F2,89.68,91.76,15.81,80.49
+xlam,1056,router_schema,ub,qwen_r,as stored,91.57,91.67,26.42,72.06
+xlam,1056,router_schema,ub,qwen_r,F1+F2,89.68,91.67,15.81,82.64
+xlam,1056,router_schema,mb,gemma_nr,as stored,93.47,92.23,26.04,72.99
+xlam,1056,router_schema,mb,gemma_nr,F1+F2,92.33,92.23,15.91,82.8
+xlam,1056,router_schema,mb,gemma_r,as stored,93.37,92.14,26.04,71.3
+xlam,1056,router_schema,mb,gemma_r,F1+F2,92.23,92.14,15.91,81.58
+xlam,1056,router_schema,mb,gptoss_low,as stored,91.76,86.36,26.04,75.14
+xlam,1056,router_schema,mb,gptoss_low,F1+F2,91.86,86.36,15.91,84.54
+xlam,1056,router_schema,mb,gptoss_r,as stored,92.14,88.45,26.04,73.28
+xlam,1056,router_schema,mb,gptoss_r,F1+F2,92.05,88.45,15.91,83.27
+xlam,1056,router_schema,mb,qwen_nr,as stored,93.75,91.76,26.04,70.52
+xlam,1056,router_schema,mb,qwen_nr,F1+F2,92.33,91.76,15.91,80.39
+xlam,1056,router_schema,mb,qwen_r,as stored,93.84,91.67,26.04,72.39
+xlam,1056,router_schema,mb,qwen_r,F1+F2,92.33,91.67,15.91,82.54

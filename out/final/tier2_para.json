@@ -1,0 +1,20 @@
+[
+ {
+  "corpus": "hermes",
+  "rows": 1342,
+  "n_F": 1341,
+  "changed_ub": 34,
+  "changed_mb": 33,
+  "Unseen": 575,
+  "ID": 767
+ },
+ {
+  "corpus": "xlam",
+  "rows": 6876,
+  "n_F": 6868,
+  "changed_ub": 42,
+  "changed_mb": 74,
+  "Unseen": 3685,
+  "ID": 3191
+ }
+]

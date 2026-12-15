@@ -1,0 +1,25 @@
+corpus,file,rows,n,system,matches_benchmark_gold_pct,matches_utterance_pct
+hermes,ID,all,188,ub,48.9,0.0
+hermes,ID,all,188,mb,40.4,1.1
+hermes,ID,not leaked,115,ub,31.3,0.0
+hermes,ID,not leaked,115,mb,27.0,1.7
+hermes,Unseen,all,87,ub,88.5,0.0
+hermes,Unseen,all,87,mb,81.6,2.3
+hermes,Unseen,not leaked,17,ub,100.0,0.0
+hermes,Unseen,not leaked,17,mb,64.7,11.8
+hermes,Case,all,196,ub,57.1,0.0
+hermes,Case,all,196,mb,46.4,2.0
+hermes,Case,not leaked,105,ub,38.1,0.0
+hermes,Case,not leaked,105,mb,26.7,3.8
+xlam,ID,all,812,ub,75.4,4.7
+xlam,ID,all,812,mb,75.0,6.7
+xlam,ID,not leaked,812,ub,75.4,4.7
+xlam,ID,not leaked,812,mb,75.0,6.7
+xlam,Unseen,all,486,ub,56.4,5.1
+xlam,Unseen,all,486,mb,48.4,9.5
+xlam,Unseen,not leaked,486,ub,56.4,5.1
+xlam,Unseen,not leaked,486,mb,48.4,9.5
+xlam,Case,all,943,ub,68.4,5.3
+xlam,Case,all,943,mb,64.9,8.0
+xlam,Case,not leaked,943,ub,68.4,5.3
+xlam,Case,not leaked,943,mb,64.9,8.0

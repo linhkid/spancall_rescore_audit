@@ -1,0 +1,19 @@
+# Large datasets and raw inputs (re-downloaded by repro/run_all.sh)
+data_hf/
+eval_v4/
+raw_jsonl/
+
+# Intermediate outputs (keep only out/final/)
+out/*
+!out/final/
+
+# Repro scratch directory
+repro/work/
+
+# Python / IDE / macOS
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.idea/
+.DS_Store
