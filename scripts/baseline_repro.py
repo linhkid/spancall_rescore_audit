@@ -6,7 +6,9 @@ import sys, json, csv, importlib.util, math
 from pathlib import Path
 repo, eval_dir, out_dir = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
 sys.path.insert(0, str(repo))
-spec = importlib.util.spec_from_file_location("export_v4_results", repo / "scripts" / "export_v4_results.py")
+export_script = repo / "scripts" / "eval" / "export_v4_results.py"  # where it lives since the Dec 15 refactor
+if not export_script.exists(): export_script = repo / "scripts" / "export_v4_results.py"
+spec = importlib.util.spec_from_file_location("export_v4_results", export_script)
 ex = importlib.util.module_from_spec(spec); spec.loader.exec_module(ex)
 from spancall.eval.hybrid_fill import merge_router_schema
 from spancall.eval.llm_parity import (load_samples, merge_with_fallback,

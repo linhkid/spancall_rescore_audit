@@ -8,7 +8,8 @@ downloads 72 MB from Hugging Face without a login.
 SPANCALL_REPO=/path/to/spancall PYTHON=/path/to/python bash run_all.sh
 ```
 
-Tested with Python 3.12, torch 2.7.1, transformers 4.53.2, numpy 2.0.1, at repository commit `5a12d92`.
+Tested with Python 3.12, torch 2.7.1, transformers 4.53.2, numpy 2.0.1, at repository commits `5a12d92` and `4056882`
+(before and after the December 15 refactor, which moved two of the scripts used here).
 You need a checkout of the project's repository that contains `results/v4_eval`, the stored predictions.
 They are not part of its public export and are not included here. The repository is only read. Everything is written to `work/` (change it with `RESCORE_DIR`).
 

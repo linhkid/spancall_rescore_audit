@@ -17,7 +17,9 @@ if [ ! -f "$W/data_hf/v4/xlam_test_adversarial-00000-of-00001.parquet" ]; then
 fi
 echo "== 2/6 rebuild the benchmark with the repository's own builder"
 $PY convert_to_raw_jsonl.py "$SPANCALL_REPO" "$W/data_hf/v4" "$W/raw_jsonl"
-$PY "$SPANCALL_REPO/scripts/build_fair_eval_v4.py" --data-dir "$W/raw_jsonl" --out-dir "$W/eval_v4" --seed 42 --adv-limit 0 --quiet
+builder="$SPANCALL_REPO/scripts/data/build_fair_eval_v4.py"   # where it lives since the Dec 15 refactor
+[ -f "$builder" ] || builder="$SPANCALL_REPO/scripts/build_fair_eval_v4.py"
+$PY "$builder" --data-dir "$W/raw_jsonl" --out-dir "$W/eval_v4" --seed 42 --adv-limit 0 --quiet
 echo "== 3/6 reproduce the paper's tables (expect 0 differing cells)"
 $PY baseline_repro.py "$SPANCALL_REPO" "$W/eval_v4" "$W/out"
 echo "== 4/6 per-row tables"

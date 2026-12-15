@@ -5,6 +5,7 @@
             same as gold -> 'gold answers the last turn (and is written in the context)'
             different    -> 'last turn needs a DIFFERENT call than the gold'
       - otherwise the original assistant answered the last user turn in prose -> 'last turn got no tool call'
+      - the conversation stops on the user's last message ("thank you") -> 'last turn got no tool call' as well
 Outputs: out/final/swap_counter.csv, leak_classes.csv, leak_class_rows.jsonl
 """
 import csv, json, re, sys
@@ -52,16 +53,20 @@ for sp in L.TIER1: print(f"  LLM swaps in {sp}: {tot[(sp,'on')]} on swap rows, {
 
 # ---------------------------------------------------------------- leak classes
 def idx(k): return int(re.search(r"(\d+)$", k).group(1))
+def ended_on_user(r, rc):
+    """The conversation stops on the user's message: the loader drops the final assistant turn, so there are fewer prose replies than earlier user turns."""
+    return sum(1 for x in rc if str(x["key"]).startswith("reply_") and "<tool_call>" not in str(x["value"])) < r["n_prev_user_turns"]
 lr = []; weird = Counter()
 for r in rows:
     if r["corpus"] != "hermes" or r["stratum"] != "F" or not r["ctx_has_gold_call"]: continue
     rc = raws[r["split"]][r["row_idx"]]["recent_context"]
     rep = sorted([x for x in rc if str(x["key"]).startswith("reply_")], key=lambda x: idx(x["key"])); last = rep[-1]
     calls = BR.parse_ctx_calls(str(last["value"]))
+    if "<tool_call>" in str(last["value"]) and not calls: weird["unparsed"] += 1
+    if ended_on_user(r, rc): calls = []   # the last printed call answered an earlier message; the final "thank you" got none
     eq = lambda a: a[0] == r["gold_tool"] and L._deep_equal(a[1], r["gold_args"])
     if calls: cls = "gold answers the last turn" if any(eq(a) for a in calls) else "last turn needs a different call"
     else: cls = "last turn got no tool call"
-    if "<tool_call>" in str(last["value"]) and not calls: weird["unparsed"] += 1
     lr.append((r, cls, calls))
 print("\nleaked Hermes F rows:", len(lr), "| unparsed last calls:", dict(weird))
 tab = []

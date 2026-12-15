@@ -1,6 +1,8 @@
 # SpanCall Benchmark Re-Score Notes
 
-Dec 15, 2026 · @Linh
+Dec 15, 2026 (updated Dec 16) · @Linh
+
+Everything here is about v4: the two released v4 checkpoints, their stored predictions in `results/v4_eval`, and the v4 evaluation files. v3.3 shows up once, as a comparison. I re-ran it all on the refactored `main` from December 15 (commit `4056882`) and got the same numbers. That refactor moved files, but the loader, augmentation, split, and scoring logic is unchanged, and so are the predictions. Links below point to the earlier commit `5a12d92`.
 
 I re-scored the stored v4 evaluation predictions after running into a few bugs in the data loader, augmentation code, and evaluator. Once you filter down to rows where the gold call actually matches the prompt, the headline ranking flips: all six LLM baselines beat both standalone SpanCall encoders by 11 to 49 points.
 
@@ -30,7 +32,7 @@ Three bugs explain why the standalone encoders looked ahead of the LLMs; two mor
 
 In [hermes.py (lines 412–427)](https://github.com/eleluong/spancall/blob/5a12d92f05d4db0f3561b5d0d4e7f69d81ab6b69/spancall/data/sources/hermes.py#L412-L427), the loader grabs the conversation's *first* tool call as the gold label, while [line 459](https://github.com/eleluong/spancall/blob/5a12d92f05d4db0f3561b5d0d4e7f69d81ab6b69/spancall/data/sources/hermes.py#L459) uses the *last* user message as the utterance. Earlier assistant turns—including that first tool call—are kept in the conversation context.
 
-Out of 1,277 rows, 944 are multi-turn, and all 944 include the exact gold call (name and arguments) right in the input context. In 645 of those 944 cases, the final user message is asking for something else entirely: 362 don't need a tool call at all (e.g., "Thanks for your help!"), and 283 need a different call. On those 283 rows, the LLMs make the right call for the latest message 73–92% of the time and get marked wrong, while SpanCall copies the earlier call from context and gets marked right about 69% of the time.
+Out of 1,277 rows, 944 are multi-turn, and all 944 include the exact gold call (name and arguments) right in the input context. In 645 of those 944 cases, the final user message is asking for something else entirely: 362 don't need a tool call at all (e.g., "Thanks for your help!"), and 283 need a different call. On those 283 rows, the LLMs make the right call for the latest message 73–92% of the time and get marked wrong, while SpanCall copies the earlier call from context and gets marked right about 69% of the time. The call they need is also printed in the context, so this shows which message each system answers, not how well it extracts.
 
 For example, in `glaive_func_calling::86d06207`, the user asks to "switch to the playlist 'Classic Rock'". The stored gold label is `play_music(song="Bohemian Rhapsody")` from the previous turn. Both encoders echo the old call and get credit; five of the six LLM setups request the playlist and get penalized.
 
@@ -76,7 +78,7 @@ The table below shows Router+Schema minus the standalone LLM (in percentage poin
 A few things stand out once you look past xLAM in-distribution:
 
 - **Hermes doesn't show a reliable gain.** The 0.9 threshold above was picked on the same rows it's evaluated on. If you tune the threshold on xLAM and transfer it to Hermes, accuracy drops 8–16 points. Tuning on half of Hermes and testing on the other half misses a 1-point tolerance in roughly a third of splits for UltraBERT and half for ModernBERT.
-- **Currency-conversion reversals account for a big chunk of the Hermes drop.** Forty of the 528 Hermes rows ask to convert an amount between two currencies (usually dollars to euros). UltraBERT flips the source and target currencies on 36 of them, and ModernBERT flips 27. The swap-augmentation bug in training directly encourages this kind of reversal, though we haven't confirmed it's the root cause yet. Drop those 40 rows and the loss at the 0.9 gate shrinks to 0.2–2.1 points.
+- **Currency-conversion reversals account for a big chunk of the Hermes drop.** Forty of the 270 ungrounded Hermes rows ask to convert an amount between two currencies (usually dollars to euros). UltraBERT flips the source and target currencies on 38 of them, and ModernBERT flips 28. No LLM flips any. The swap-augmentation bug in training directly encourages this kind of reversal, though we haven't confirmed it's the root cause yet. Drop those 40 rows and the loss at the 0.9 gate shrinks to 0.2–2.0 points.
 - **Unseen tools still struggle on multi-argument calls.** On xLAM's unseen-tool split, scalar accuracy looks on par with in-distribution (84–85% vs. 81–83%), mostly because 77% of the unseen-tool rows have at most one argument (compared to 53% in-distribution). On two-argument calls, accuracy drops 12–14 points; on three or more arguments, it drops 33–39 points.
 - **Unseen-schema hybrid performance is still untested.** None of the LLM baselines were run on the unseen-schema split, so we don't yet know if the xLAM hybrid result holds up on new tools.
 
@@ -122,7 +124,7 @@ While reading through the repo, a few unrelated issues came up (each double-chec
 | BFCL v3 | The 99.3–99.7% tool accuracy counts abstentions as correct, and 400 of the 600 rows only offer one tool so the tool head never runs. | [resolver.py, lines 698–708](https://github.com/eleluong/spancall/blob/5a12d92f05d4db0f3561b5d0d4e7f69d81ab6b69/spancall/lean/resolver.py#L698-L708) |
 | Statistics | The paper quotes p-values, but the export script only computes confidence intervals. | [05\_results.tex, line 13](https://github.com/eleluong/spancall/blob/5a12d92f05d4db0f3561b5d0d4e7f69d81ab6b69/research_paper/sections/05_results.tex#L13), [export\_v4\_results.py](https://github.com/eleluong/spancall/blob/5a12d92f05d4db0f3561b5d0d4e7f69d81ab6b69/scripts/export_v4_results.py#L194-L254) |
 | Latency | SpanCall's encoder latency is divided by batch size, while LLM latencies are hosted API round trips—the 10–96× speedup compares the two directly. | [resolver.py, line 1970](https://github.com/eleluong/spancall/blob/5a12d92f05d4db0f3561b5d0d4e7f69d81ab6b69/spancall/lean/resolver.py#L1970) |
-| Training record | Neither released v4 checkpoint has a training log in the repo. The appendix says 2 epochs at batch 256 while the README and model card say 3 epochs at batch 128, and PyTorch isn't seeded. | [07\_appendix.tex, line 57](https://github.com/eleluong/spancall/blob/5a12d92f05d4db0f3561b5d0d4e7f69d81ab6b69/research_paper/sections/07_appendix.tex#L57), [README.md, line 254](https://github.com/eleluong/spancall/blob/5a12d92f05d4db0f3561b5d0d4e7f69d81ab6b69/README.md#L254) |
+| Training record | Neither released v4 checkpoint has a training log in the repo. The appendix says 2 epochs at batch 256 while the README and model card say 3 epochs at batch 128, and the v4 trainer doesn't seed PyTorch (the v4.1 one does). | [07\_appendix.tex, line 57](https://github.com/eleluong/spancall/blob/5a12d92f05d4db0f3561b5d0d4e7f69d81ab6b69/research_paper/sections/07_appendix.tex#L57), [README.md, line 254](https://github.com/eleluong/spancall/blob/5a12d92f05d4db0f3561b5d0d4e7f69d81ab6b69/README.md#L254) |
 | Related work | SPLAT (ACL 2023) scores spans against schema queries in a single encoder pass for dialogue state tracking—closest prior work I found, currently uncited. | [arXiv 2306.09340](https://arxiv.org/abs/2306.09340) |
 | Rust port | ISO dates with days 10–31 don't generate a candidate (verified by testing the regex pattern, not by compiling/running the Rust crate). | [masks.rs, lines 82–90](https://github.com/eleluong/spancall/blob/5a12d92f05d4db0f3561b5d0d4e7f69d81ab6b69/rust/crates/spancall-pipeline/src/masks.rs#L82-L90) |
 | SDK | Relative dates anchor to `2026-01-01` when `now` is omitted, and `wrap_openai` treats `AsyncOpenAI` as synchronous. | [resolver.py, lines 180–191](https://github.com/eleluong/spancall/blob/5a12d92f05d4db0f3561b5d0d4e7f69d81ab6b69/spancall/lean/resolver.py#L180-L191), [openai\_wrapper.py, lines 449–451](https://github.com/eleluong/spancall/blob/5a12d92f05d4db0f3561b5d0d4e7f69d81ab6b69/spancall/sdk/openai_wrapper.py#L449-L451) |
@@ -135,11 +137,10 @@ While reading through the repo, a few unrelated issues came up (each double-chec
 - **LLM scores on Hermes are slightly understated:** Nested parameters were passed to the LLMs as dotted names and never re-nested before scoring. Fixing that bumps LLM scores by another 3–5 points on the single-turn rows.
 - **Unmeasured train/test overlap:** I didn't download the full training split, so I don't know how many originals of Tier 1's augmented rows actually ended up in the final training mix.
 - **Pretraining contamination:** Both Hermes and xLAM are public datasets, so the LLM baselines may have seen them during pretraining.
-- **Manifest hash mismatch:** Rebuilding the eval files reproduces the paper's IDs and scores, and matches the December 5 manifest hashes, but not the December 7 manifest. Worth checking what changed between Dec 5 and Dec 7.
 
 ## Verification and how to reproduce
 
-No models were re-run for this audit. Everything here comes from re-scoring the stored predictions against the public v4 evaluation splits using the repo's own evaluator. As a sanity check, that setup first reproduced the exported tables with zero discrepancies (64 Tier 1 rows, 128 complexity rows, and 16 Tier 2 rows).
+No models were re-run for this audit. Everything here comes from re-scoring the stored predictions against the public v4 evaluation splits using the repo's own evaluator. As a sanity check, that setup first reproduced the exported tables with zero discrepancies (64 Tier 1 rows, 128 complexity rows, and 16 Tier 2 rows). The evaluation files are the paper's own: all 12 match the December 7 manifest byte for byte once two storage differences are undone (the Hugging Face upload fills empty `source` fields with "recent", and the original files escape non-ASCII characters).
 
 To catch scoring bugs in my own scripts, I ran 186 cross-checks across five independent re-implementations written from the metric definitions before looking at the target numbers: 172 matched exactly, 9 differed by rounding or a handful of rows, and 5 had bugs that are fixed in the numbers above.
 
@@ -149,7 +150,7 @@ I also did blind sample checks on two subsets:
 
 Note that the analysis scripts, cross-checks, and blind labels were all generated with Claude rather than labeled manually by a human, so it's worth spot-checking a few rows yourself before acting on them.
 
-Everything can be reproduced from the `repro` folder included alongside these notes—it runs in 3–7 minutes on a laptop, needs no GPU, and downloads about 72 MB. The README maps each script to its output table. If you want to inspect the Hermes leak directly, `out/final/leak_class_rows.jsonl` lists every multi-turn Hermes row alongside its final user message, stored gold call, and the actual next call in the conversation.
+Everything can be reproduced from the `repro` folder included alongside these notes—it runs in 3–7 minutes on a laptop, needs no GPU, downloads about 72 MB, and works on the repo before or after the December 15 refactor. The README maps each script to its output table. If you want to inspect the Hermes leak directly, `out/final/leak_class_rows.jsonl` lists every multi-turn Hermes row alongside its final user message, stored gold call, and the actual next call in the conversation.
 
 ```bash
 SPANCALL_REPO=/path/to/spancall bash run_all.sh
